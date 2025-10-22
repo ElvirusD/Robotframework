@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.12.0 on win32)" generated="2025-09-29T14:52:45.228537" rpa="false" schemaversion="5">
+<suite id="s1" name="Automatisation E2E Robotframework" source="C:\Users\clems\Automatisation_E2E_Robotframework">
+<suite id="s1-s1" name="Automatisation site e-commerce" source="C:\Users\clems\Automatisation_E2E_Robotframework\Automatisation_site_e-commerce.robot">
+<kw name="Effacement des ficihiers" type="SETUP">
+<kw name="Remove File" owner="OperatingSystem">
+<msg time="2025-09-29T14:52:46.151626" level="INFO" html="true">Removed file '&lt;a href="file://C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-1.log"&gt;C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-1.log&lt;/a&gt;'.</msg>
+<msg time="2025-09-29T14:52:46.153775" level="INFO" html="true">Removed file '&lt;a href="file://C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-2.log"&gt;C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-2.log&lt;/a&gt;'.</msg>
+<msg time="2025-09-29T14:52:46.156029" level="INFO" html="true">Removed file '&lt;a href="file://C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-3.log"&gt;C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-3.log&lt;/a&gt;'.</msg>
+<msg time="2025-09-29T14:52:46.158320" level="INFO" html="true">Removed file '&lt;a href="file://C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-4.log"&gt;C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-4.log&lt;/a&gt;'.</msg>
+<msg time="2025-09-29T14:52:46.160616" level="INFO" html="true">Removed file '&lt;a href="file://C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-5.log"&gt;C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-5.log&lt;/a&gt;'.</msg>
+<msg time="2025-09-29T14:52:46.162093" level="INFO" html="true">Removed file '&lt;a href="file://C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-6.log"&gt;C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-6.log&lt;/a&gt;'.</msg>
+<arg>geckodriver-*.log</arg>
+<doc>Removes a file with the given path.</doc>
+<status status="PASS" start="2025-09-29T14:52:46.148431" elapsed="0.013662"/>
+</kw>
+<kw name="Remove File" owner="OperatingSystem">
+<msg time="2025-09-29T14:52:46.165249" level="INFO" html="true">File '&lt;a href="file://C:\Users\clems\Automatisation_E2E_Robotframework\selenium-screenshot-*.png"&gt;C:\Users\clems\Automatisation_E2E_Robotframework\selenium-screenshot-*.png&lt;/a&gt;' does not exist.</msg>
+<arg>selenium-screenshot-*.png</arg>
+<doc>Removes a file with the given path.</doc>
+<status status="PASS" start="2025-09-29T14:52:46.163203" elapsed="0.003052"/>
+</kw>
+<status status="PASS" start="2025-09-29T14:52:46.145060" elapsed="0.021195"/>
+</kw>
+<test id="s1-s1-t1" name="Effectuer plusieurs Achats" line="41">
+<kw name="Achat multi-produits">
+<kw name="Test connexion valide">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:52:46.175909" level="INFO">Opening browser 'firefox' to base url 'https://www.demoblaze.com/index.html'.</msg>
+<arg>${site_web}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-29T14:52:46.174906" elapsed="14.357204"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:00.872715" level="INFO">Current page contains text 'PRODUCT STORE'.</msg>
+<arg>PRODUCT STORE</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-29T14:53:00.584632" elapsed="0.290083"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:00.886718" level="INFO">Clicking element 'id=login2'.</msg>
+<arg>id=login2</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:00.877715" elapsed="0.214543"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-29T14:53:04.094508" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-29T14:53:01.092258" elapsed="3.003265"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:04.119653" level="INFO">Current page contains text 'Close'.</msg>
+<arg>Close</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-29T14:53:04.096530" elapsed="0.024174"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id=loginusername</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:04.120704" elapsed="0.017584"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:04.140309" level="INFO">Typing text 'Clemsong228' into text field 'loginusername'.</msg>
+<arg>loginusername</arg>
+<arg>${user_name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:04.139302" elapsed="0.123079"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id=loginpassword</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:04.262381" elapsed="0.012276"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:04.275664" level="INFO">Typing password into text field 'loginpassword'.</msg>
+<msg time="2025-09-29T14:53:04.284831" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>loginpassword</arg>
+<arg>${passwrd}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:04.274657" elapsed="0.064021"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:04.340678" level="INFO">Clicking button '//*[@id="logInModal"]/div/div/div[3]/button[2]'.</msg>
+<arg>//*[@id="logInModal"]/div/div/div[3]/button[2]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:04.339678" elapsed="0.096624"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:04.447931" level="INFO">Current page contains text 'CATEGORIES'.</msg>
+<arg>CATEGORIES</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-29T14:53:04.437305" elapsed="0.011629"/>
+</kw>
+<arg>${user_name}</arg>
+<arg>${password}</arg>
+<status status="PASS" start="2025-09-29T14:52:46.173904" elapsed="18.276053"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-29T14:53:06.452699" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-29T14:53:04.450961" elapsed="2.002885"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:06.455848" level="INFO">Clicking element '//*[@id="tbodyid"]/div[3]/div/div/h4/a'.</msg>
+<arg>//*[@id="tbodyid"]/div[3]/div/div/h4/a</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:06.453846" elapsed="0.552473"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-29T14:53:09.007622" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-29T14:53:07.006319" elapsed="2.001303"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:09.009884" level="INFO">Clicking element '//a[text()="Add to cart"]'.</msg>
+<arg>//a[text()="Add to cart"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:09.008635" elapsed="0.110239"/>
+</kw>
+<kw name="Handle Alert" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:09.128183" level="INFO">HANDLE::&lt;class 'NoneType'&gt;::None</msg>
+<msg time="2025-09-29T14:53:09.684106" level="INFO">${alerte} = Product added.</msg>
+<var>${alerte}</var>
+<arg>ACCEPT</arg>
+<doc>Handles the current alert and returns its message.</doc>
+<status status="PASS" start="2025-09-29T14:53:09.118874" elapsed="0.566427"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${alerte}</arg>
+<arg>Product added.</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-09-29T14:53:09.686553" elapsed="0.001999"/>
+</kw>
+<kw name="Home page">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:09.691552" level="INFO">Clicking link '//*[@id="navbarExample"]/ul/li[1]/a'.</msg>
+<arg>//*[@id="navbarExample"]/ul/li[1]/a</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:09.690551" elapsed="0.464470"/>
+</kw>
+<status status="PASS" start="2025-09-29T14:53:09.689552" elapsed="0.465469"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-29T14:53:12.158077" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-29T14:53:10.156027" elapsed="2.002050"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:12.160136" level="INFO">Clicking element '//*[@id="tbodyid"]/div[1]/div/div/h4/a'.</msg>
+<arg>//*[@id="tbodyid"]/div[1]/div/div/h4/a</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:12.159106" elapsed="0.344612"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-29T14:53:14.505014" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-29T14:53:12.504723" elapsed="2.001313"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:14.507043" level="INFO">Clicking element '//a[text()="Add to cart"]'.</msg>
+<arg>//a[text()="Add to cart"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:14.506036" elapsed="0.099549"/>
+</kw>
+<kw name="Handle Alert" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:14.607592" level="INFO">HANDLE::&lt;class 'NoneType'&gt;::None</msg>
+<msg time="2025-09-29T14:53:15.145434" level="INFO">${alert} = Product added.</msg>
+<var>${alert}</var>
+<arg>ACCEPT</arg>
+<doc>Handles the current alert and returns its message.</doc>
+<status status="PASS" start="2025-09-29T14:53:14.606589" elapsed="0.538845"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${alert}</arg>
+<arg>Product added.</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-09-29T14:53:15.146800" elapsed="0.001003"/>
+</kw>
+<kw name="Home page">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:15.150801" level="INFO">Clicking link '//*[@id="navbarExample"]/ul/li[1]/a'.</msg>
+<arg>//*[@id="navbarExample"]/ul/li[1]/a</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:15.149802" elapsed="0.368497"/>
+</kw>
+<status status="PASS" start="2025-09-29T14:53:15.148801" elapsed="0.370658"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-29T14:53:17.520699" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-29T14:53:15.519459" elapsed="2.002561"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:17.524114" level="INFO">Clicking element '//*[@id="tbodyid"]/div[2]/div/div/h4/a'.</msg>
+<arg>//*[@id="tbodyid"]/div[2]/div/div/h4/a</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:17.523096" elapsed="0.429034"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-29T14:53:19.955210" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-29T14:53:17.953130" elapsed="2.003092"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:19.957227" level="INFO">Clicking element '//a[text()="Add to cart"]'.</msg>
+<arg>//a[text()="Add to cart"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:19.956222" elapsed="0.103383"/>
+</kw>
+<kw name="Handle Alert" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:20.061650" level="INFO">HANDLE::&lt;class 'NoneType'&gt;::None</msg>
+<msg time="2025-09-29T14:53:20.592375" level="INFO">${alerte} = Product added.</msg>
+<var>${alerte}</var>
+<arg>ACCEPT</arg>
+<doc>Handles the current alert and returns its message.</doc>
+<status status="PASS" start="2025-09-29T14:53:20.060625" elapsed="0.531750"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${alert}</arg>
+<arg>Product added.</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-09-29T14:53:20.593507" elapsed="0.002088"/>
+</kw>
+<kw name="Home page">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:20.600915" level="INFO">Clicking link '//*[@id="navbarExample"]/ul/li[1]/a'.</msg>
+<arg>//*[@id="navbarExample"]/ul/li[1]/a</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:20.597715" elapsed="0.381805"/>
+</kw>
+<status status="PASS" start="2025-09-29T14:53:20.595595" elapsed="0.383925"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-29T14:53:22.981062" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-29T14:53:20.980627" elapsed="2.000945"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:22.983071" level="INFO">Clicking element '//*[@id="tbodyid"]/div[7]/div/div/h4/a'.</msg>
+<arg>//*[@id="tbodyid"]/div[7]/div/div/h4/a</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:22.981572" elapsed="0.362989"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-29T14:53:25.347350" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-29T14:53:23.345989" elapsed="2.001872"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:25.348865" level="INFO">Clicking element '//a[text()="Add to cart"]'.</msg>
+<arg>//a[text()="Add to cart"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:25.347861" elapsed="0.105317"/>
+</kw>
+<kw name="Handle Alert" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:25.455192" level="INFO">HANDLE::&lt;class 'NoneType'&gt;::None</msg>
+<msg time="2025-09-29T14:53:25.987393" level="INFO">${alerte} = Product added.</msg>
+<var>${alerte}</var>
+<arg>ACCEPT</arg>
+<doc>Handles the current alert and returns its message.</doc>
+<status status="PASS" start="2025-09-29T14:53:25.454189" elapsed="0.534363"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${alerte}</arg>
+<arg>Product added.</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-09-29T14:53:25.989593" elapsed="0.000000"/>
+</kw>
+<kw name="Home page">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:25.994043" level="INFO">Clicking link '//*[@id="navbarExample"]/ul/li[1]/a'.</msg>
+<arg>//*[@id="navbarExample"]/ul/li[1]/a</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:25.993011" elapsed="0.436542"/>
+</kw>
+<status status="PASS" start="2025-09-29T14:53:25.990988" elapsed="0.439918"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-29T14:53:28.432355" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-29T14:53:26.430906" elapsed="2.002472"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:28.435628" level="INFO">Clicking element '//*[@id="tbodyid"]/div[8]/div/div/h4/a'.</msg>
+<arg>//*[@id="tbodyid"]/div[8]/div/div/h4/a</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:28.434380" elapsed="0.442439"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-29T14:53:30.877907" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-29T14:53:28.876819" elapsed="2.002103"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:30.879950" level="INFO">Clicking element '//a[text()="Add to cart"]'.</msg>
+<arg>//a[text()="Add to cart"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:30.878922" elapsed="0.114449"/>
+</kw>
+<kw name="Handle Alert" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:30.994487" level="INFO">HANDLE::&lt;class 'NoneType'&gt;::None</msg>
+<msg time="2025-09-29T14:53:31.535044" level="INFO">${alerte} = Product added.</msg>
+<var>${alerte}</var>
+<arg>ACCEPT</arg>
+<doc>Handles the current alert and returns its message.</doc>
+<status status="PASS" start="2025-09-29T14:53:30.993371" elapsed="0.542680"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${alerte}</arg>
+<arg>Product added.</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-09-29T14:53:31.536051" elapsed="0.001998"/>
+</kw>
+<kw name="Home page">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:31.540522" level="INFO">Clicking link '//*[@id="navbarExample"]/ul/li[1]/a'.</msg>
+<arg>//*[@id="navbarExample"]/ul/li[1]/a</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:31.539048" elapsed="0.387010"/>
+</kw>
+<status status="PASS" start="2025-09-29T14:53:31.539048" elapsed="0.388326"/>
+</kw>
+<kw name="Voir mon panier">
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:31.929444" level="INFO">Clicking link '//*[@id="cartur"]'.</msg>
+<arg>//*[@id="cartur"]</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:31.928442" elapsed="0.444688"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:32.396001" level="INFO">Current page contains text 'Products'.</msg>
+<arg>Products</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-29T14:53:32.373130" elapsed="0.022871"/>
+</kw>
+<status status="PASS" start="2025-09-29T14:53:31.927374" elapsed="0.469628"/>
+</kw>
+<kw name="Place order info">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:32.408004" level="INFO">Clicking button '//*[text()="Place Order"]'.</msg>
+<arg>//*[text()="Place Order"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:32.407005" elapsed="0.100336"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:32.518245" level="INFO">Current page contains text 'Place order'.</msg>
+<arg>Place order</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-29T14:53:32.507341" elapsed="0.011904"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=name</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-29T14:53:32.521252" elapsed="0.208143"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>//*[@id="name"]</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:32.729395" elapsed="0.011210"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:32.742728" level="INFO">Typing text 'Clemsong228' into text field 'id=name'.</msg>
+<arg>id=name</arg>
+<arg>${user_name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:32.741619" elapsed="0.078193"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id=country</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:32.820811" elapsed="0.012884"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:32.835669" level="INFO">Typing text 'France' into text field 'id=country'.</msg>
+<arg>id=country</arg>
+<arg>${pays}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:32.834207" elapsed="0.042557"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id=city</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:32.876764" elapsed="0.013020"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:32.891216" level="INFO">Typing text 'Lyon' into text field 'id=city'.</msg>
+<arg>id=city</arg>
+<arg>${ville}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:32.889784" elapsed="0.057308"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id=card</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:32.948099" elapsed="0.015868"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:32.967008" level="INFO">Typing text '45126378978' into text field 'id=card'.</msg>
+<arg>id=card</arg>
+<arg>${Ma_CB}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:32.965000" elapsed="0.046588"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id=month</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:33.012598" elapsed="0.010432"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:33.025068" level="INFO">Typing text '09' into text field 'id=month'.</msg>
+<arg>id=month</arg>
+<arg>${Mois_expi}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:33.024040" elapsed="0.038009"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id=year</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:33.063198" elapsed="0.027351"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:33.092550" level="INFO">Typing text '2035' into text field 'id=year'.</msg>
+<arg>id=year</arg>
+<arg>${year_expi}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:33.090549" elapsed="0.068901"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-29T14:53:35.160572" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-29T14:53:33.160484" elapsed="2.001090"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:35.162574" level="INFO">Clicking button '//*[@id="orderModal"]/div/div/div[3]/button[2]'.</msg>
+<arg>//*[@id="orderModal"]/div/div/div[3]/button[2]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:53:35.161574" elapsed="0.146543"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:53:35.321439" level="INFO">Current page contains text 'Thank you for your purchase!'.</msg>
+<arg>Thank you for your purchase!</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-29T14:53:35.309124" elapsed="0.013648"/>
+</kw>
+<status status="PASS" start="2025-09-29T14:53:32.398013" elapsed="2.925766"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-29T14:53:37.325685" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-29T14:53:35.323779" elapsed="2.002417"/>
+</kw>
+<arg>${user_name}</arg>
+<arg>${passwrd}</arg>
+<status status="PASS" start="2025-09-29T14:52:46.172901" elapsed="51.153295"/>
+</kw>
+<status status="PASS" start="2025-09-29T14:52:46.167319" elapsed="51.161540"/>
+</test>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-09-29T14:53:37.354256" elapsed="4.577980"/>
+</kw>
+<status status="PASS" start="2025-09-29T14:52:45.318030" elapsed="56.614206"/>
+</suite>
+<status status="PASS" start="2025-09-29T14:52:45.243539" elapsed="56.704542"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Automatisation E2E Robotframework" id="s1" pass="1" fail="0" skip="0">Automatisation E2E Robotframework</stat>
+<stat name="Automatisation site e-commerce" id="s1-s1" pass="1" fail="0" skip="0">Automatisation E2E Robotframework.Automatisation site e-commerce</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.12.0 on win32)" generated="2025-09-29T14:48:08.892366" rpa="false" schemaversion="5">
+<suite id="s1" name="Automatisation site e-commerce" source="C:\Users\clems\Automatisation_E2E_Robotframework\Automatisation_site_e-commerce.robot">
+<kw name="Effacement des ficihiers" type="SETUP">
+<kw name="Remove File" owner="OperatingSystem">
+<msg time="2025-09-29T14:48:09.768079" level="INFO" html="true">Removed file '&lt;a href="file://C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-1.log"&gt;C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-1.log&lt;/a&gt;'.</msg>
+<msg time="2025-09-29T14:48:09.770328" level="INFO" html="true">Removed file '&lt;a href="file://C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-2.log"&gt;C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-2.log&lt;/a&gt;'.</msg>
+<msg time="2025-09-29T14:48:09.772519" level="INFO" html="true">Removed file '&lt;a href="file://C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-3.log"&gt;C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-3.log&lt;/a&gt;'.</msg>
+<msg time="2025-09-29T14:48:09.776306" level="INFO" html="true">Removed file '&lt;a href="file://C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-4.log"&gt;C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-4.log&lt;/a&gt;'.</msg>
+<msg time="2025-09-29T14:48:09.779306" level="INFO" html="true">Removed file '&lt;a href="file://C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-5.log"&gt;C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-5.log&lt;/a&gt;'.</msg>
+<msg time="2025-09-29T14:48:09.781306" level="INFO" html="true">Removed file '&lt;a href="file://C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-6.log"&gt;C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-6.log&lt;/a&gt;'.</msg>
+<msg time="2025-09-29T14:48:09.783307" level="INFO" html="true">Removed file '&lt;a href="file://C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-7.log"&gt;C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-7.log&lt;/a&gt;'.</msg>
+<msg time="2025-09-29T14:48:09.785619" level="INFO" html="true">Removed file '&lt;a href="file://C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-8.log"&gt;C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-8.log&lt;/a&gt;'.</msg>
+<msg time="2025-09-29T14:48:09.787618" level="INFO" html="true">Removed file '&lt;a href="file://C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-9.log"&gt;C:\Users\clems\Automatisation_E2E_Robotframework\geckodriver-9.log&lt;/a&gt;'.</msg>
+<arg>geckodriver-*.log</arg>
+<doc>Removes a file with the given path.</doc>
+<status status="PASS" start="2025-09-29T14:48:09.766176" elapsed="0.021442"/>
+</kw>
+<kw name="Remove File" owner="OperatingSystem">
+<msg time="2025-09-29T14:48:09.792209" level="INFO" html="true">Removed file '&lt;a href="file://C:\Users\clems\Automatisation_E2E_Robotframework\selenium-screenshot-1.png"&gt;C:\Users\clems\Automatisation_E2E_Robotframework\selenium-screenshot-1.png&lt;/a&gt;'.</msg>
+<msg time="2025-09-29T14:48:09.794455" level="INFO" html="true">Removed file '&lt;a href="file://C:\Users\clems\Automatisation_E2E_Robotframework\selenium-screenshot-2.png"&gt;C:\Users\clems\Automatisation_E2E_Robotframework\selenium-screenshot-2.png&lt;/a&gt;'.</msg>
+<arg>selenium-screenshot-*.png</arg>
+<doc>Removes a file with the given path.</doc>
+<status status="PASS" start="2025-09-29T14:48:09.787618" elapsed="0.006837"/>
+</kw>
+<status status="PASS" start="2025-09-29T14:48:09.764334" elapsed="0.030121"/>
+</kw>
+<test id="s1-t1" name="Inscription valide" line="19">
+<kw name="Test Inscription">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:09.796655" level="INFO">Opening browser 'firefox' to base url 'https://www.demoblaze.com/index.html'.</msg>
+<arg>${site_web}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-29T14:48:09.796655" elapsed="13.293146"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:23.208062" level="INFO">Current page contains text 'PRODUCT STORE'.</msg>
+<arg>PRODUCT STORE</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-29T14:48:23.089801" elapsed="0.119259"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:23.211059" level="INFO">Clicking element '//*[@id="signin2"]'.</msg>
+<arg>//*[@id="signin2"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:48:23.209060" elapsed="0.507463"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-29T14:48:24.224787" level="INFO">Slept 500 milliseconds.</msg>
+<arg>0.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-29T14:48:23.716523" elapsed="0.516289"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:24.288529" level="INFO">Current page contains text 'Sign up'.</msg>
+<arg>Sign up</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-29T14:48:24.232812" elapsed="0.055717"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id=sign-username</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:48:24.289528" elapsed="0.081838"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:24.372365" level="INFO">Typing text 'Test_user1995' into text field 'sign-username'.</msg>
+<arg>sign-username</arg>
+<arg>${new_username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:48:24.371366" elapsed="0.174065"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id=sign-password</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:48:24.545431" elapsed="0.022239"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:24.568669" level="INFO">Typing password into text field 'sign-password'.</msg>
+<msg time="2025-09-29T14:48:24.583375" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>sign-password</arg>
+<arg>${passwrd}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:48:24.568669" elapsed="0.124928"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:24.694596" level="INFO">Clicking button '//*[@id="signInModal"]/div/div/div[3]/button[2]'.</msg>
+<arg>//*[@id="signInModal"]/div/div/div[3]/button[2]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:48:24.693597" elapsed="0.108591"/>
+</kw>
+<arg>${new_username}</arg>
+<arg>${passwrd}</arg>
+<status status="PASS" start="2025-09-29T14:48:09.795512" elapsed="15.006676"/>
+</kw>
+<status status="PASS" start="2025-09-29T14:48:09.794455" elapsed="15.014733"/>
+</test>
+<test id="s1-t2" name="Authentification valide" line="22">
+<kw name="Test connexion valide">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:24.836073" level="INFO">Opening browser 'firefox' to base url 'https://www.demoblaze.com/index.html'.</msg>
+<arg>${site_web}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-29T14:48:24.835075" elapsed="11.425051"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:36.302172" level="INFO">Current page contains text 'PRODUCT STORE'.</msg>
+<arg>PRODUCT STORE</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-29T14:48:36.261125" elapsed="0.042048"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:36.309189" level="INFO">Clicking element 'id=login2'.</msg>
+<arg>id=login2</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:48:36.303173" elapsed="0.171508"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-29T14:48:39.475988" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-29T14:48:36.474681" elapsed="3.001307"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:39.497640" level="INFO">Current page contains text 'Close'.</msg>
+<arg>Close</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-29T14:48:39.477085" elapsed="0.021576"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id=loginusername</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:48:39.498661" elapsed="0.013460"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:39.513127" level="INFO">Typing text 'Clemsong228' into text field 'loginusername'.</msg>
+<arg>loginusername</arg>
+<arg>${user_name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:48:39.512121" elapsed="0.122925"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id=loginpassword</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:48:39.635046" elapsed="0.012703"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:39.648749" level="INFO">Typing password into text field 'loginpassword'.</msg>
+<msg time="2025-09-29T14:48:39.661896" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>loginpassword</arg>
+<arg>${passwrd}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:48:39.647749" elapsed="0.041849"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:39.690604" level="INFO">Clicking button '//*[@id="logInModal"]/div/div/div[3]/button[2]'.</msg>
+<arg>//*[@id="logInModal"]/div/div/div[3]/button[2]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:48:39.690604" elapsed="0.090094"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:39.791133" level="INFO">Current page contains text 'CATEGORIES'.</msg>
+<arg>CATEGORIES</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-29T14:48:39.781699" elapsed="0.010443"/>
+</kw>
+<arg>${user_name}</arg>
+<arg>${passwrd}</arg>
+<status status="PASS" start="2025-09-29T14:48:24.826650" elapsed="14.965492"/>
+</kw>
+<status status="PASS" start="2025-09-29T14:48:24.825648" elapsed="14.966494"/>
+</test>
+<test id="s1-t3" name="Authentification non valide" line="25">
+<kw name="Test connexion valide">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:39.797698" level="INFO">Opening browser 'firefox' to base url 'https://www.demoblaze.com/index.html'.</msg>
+<arg>${site_web}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-29T14:48:39.796696" elapsed="12.313423"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:52.472555" level="INFO">Current page contains text 'PRODUCT STORE'.</msg>
+<arg>PRODUCT STORE</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-29T14:48:52.150111" elapsed="0.322444"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:52.474561" level="INFO">Clicking element 'id=login2'.</msg>
+<arg>id=login2</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:48:52.473554" elapsed="0.536539"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-29T14:48:56.023944" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-29T14:48:53.010093" elapsed="3.014852"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:56.044947" level="INFO">Current page contains text 'Close'.</msg>
+<arg>Close</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-29T14:48:56.024945" elapsed="0.020002"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id=loginusername</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:48:56.044947" elapsed="0.015003"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:56.061951" level="INFO">Typing text 'Clemsong228' into text field 'loginusername'.</msg>
+<arg>loginusername</arg>
+<arg>${user_name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:48:56.060948" elapsed="0.207064"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id=loginpassword</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:48:56.270012" elapsed="0.016000"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:56.287015" level="INFO">Typing password into text field 'loginpassword'.</msg>
+<msg time="2025-09-29T14:48:56.308531" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>loginpassword</arg>
+<arg>${passwrd}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:48:56.286012" elapsed="0.159044"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:56.449058" level="INFO">Clicking button '//*[@id="logInModal"]/div/div/div[3]/button[2]'.</msg>
+<arg>//*[@id="logInModal"]/div/div/div[3]/button[2]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-29T14:48:56.445056" elapsed="0.168074"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:56.639132" level="INFO">Current page contains text 'CATEGORIES'.</msg>
+<arg>CATEGORIES</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-29T14:48:56.614128" elapsed="0.025004"/>
+</kw>
+<arg>${user_name}</arg>
+<arg>${Wrg_passwrd}</arg>
+<status status="PASS" start="2025-09-29T14:48:39.794354" elapsed="16.844778"/>
+</kw>
+<status status="PASS" start="2025-09-29T14:48:39.793153" elapsed="16.858980"/>
+</test>
+<test id="s1-t4" name="Inscription non valide" line="28">
+<kw name="Test inscription invalide">
+<kw name="Test Inscription">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:48:56.711669" level="INFO">Opening browser 'firefox' to base url 'https://www.demoblaze.com/index.html'.</msg>
+<arg>${site_web}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-29T14:48:56.703665" elapsed="28.686107"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:49:25.753042" level="INFO">Current page contains text 'PRODUCT STORE'.</msg>
+<arg>PRODUCT STORE</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-29T14:49:25.413702" elapsed="0.339340"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-29T14:49:25.757381" level="INFO">Clicking element '//*[@id="signin2"]'.</msg>
+<arg>//*[@id="signin2"]</arg>
+<doc>
